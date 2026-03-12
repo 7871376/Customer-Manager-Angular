@@ -7,4 +7,5 @@ export const appConfig: ApplicationConfig = {
     provideBrowserGlobalErrorListeners(),
     provideRouter(routes)
   ]
-};
+};  // This file is used to configure the Angular application. 
+    // It provides global error listeners and sets up the router with the defined routes.

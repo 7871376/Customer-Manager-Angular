@@ -1,10 +1,12 @@
+<!-- breadcrumb nav -->
 <a routerLink="/customers">Customers</a>
 <br><br>
 
 <h1>{{ title() }}</h1>
 
+<!-- a button to change the title -->
 <button (click)="changeTitle()">Click me</button>
 
 <hr>
 
-<router-outlet></router-outlet>
+<router-outlet></router-outlet> <!-- This is where the routed components will be displayed -->
